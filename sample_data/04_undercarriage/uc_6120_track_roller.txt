@@ -1,0 +1,8 @@
+Part ID: UC-6120-TR
+Category: Undercarriage
+Component Name: Heavy-Duty Sealed & Lubricated Track Roller
+Material: Through-Hardened Forged Steel Shell
+Dimensions: 195mm diameter x 240mm length
+Compatible Models: CAT D6T, CAT D6XE Dozers, CAT 320 Excavators
+Service Interval: Check flange wear and oil seals every 1,000 operating hours.
+Notes: Engineered for rocky terrain and continuous travel duty cycles.

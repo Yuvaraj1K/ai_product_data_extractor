@@ -1,0 +1,8 @@
+Part ID: ENG-8830-TB
+Category: Engine & Filtration
+Component Name: Variable Geometry Turbocharger Cartridge
+Material: Inconel Turbine Wheel with Cast Aluminum Compressor
+Dimensions: 290mm x 240mm x 210mm
+Compatible Models: CAT C9.3, CAT C13 Engines
+Service Interval: Inspect shaft play and oil lines every 1,000 operating hours.
+Notes: Verify oil supply pressure at idle before full-load test.

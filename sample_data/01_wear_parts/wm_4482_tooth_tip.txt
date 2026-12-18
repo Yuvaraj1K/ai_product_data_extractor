@@ -1,0 +1,8 @@
+Part ID: WM-4482-HD
+Category: Ground Engaging Wear Parts
+Component Name: Heavy-Duty Ground Engaging Tooth Tip
+Material: Forged Alloy Steel (Hardness 52 HRC)
+Dimensions: 245mm x 110mm x 95mm
+Compatible Models: CAT 320D, CAT 323, CAT 330 Excavators
+Service Interval: Inspect every 250 operating hours; replace at 1,500 hours.
+Notes: Designed for high-abrasion quarry and mining applications. Ensure locking pin LP-90 is replaced during installation.

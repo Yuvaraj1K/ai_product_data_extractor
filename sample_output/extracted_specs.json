@@ -1,0 +1,154 @@
+[
+  {
+    "spec": {
+      "part_id": "WM-4482-HD",
+      "component_name": "Heavy-Duty Ground Engaging Tooth Tip",
+      "material": "Forged Alloy Steel (Hardness 52 HRC)",
+      "dimensions": "245mm x 110mm x 95mm",
+      "compatible_models": [
+        "CAT 320D",
+        "CAT 323",
+        "CAT 330 Excavators"
+      ],
+      "service_interval_hours": 250
+    },
+    "confidence": 0.92,
+    "needs_review": false,
+    "validation_warnings": [],
+    "section": "01_wear_parts",
+    "source_file": "sample_data/01_wear_parts/wm_4482_tooth_tip.txt"
+  },
+  {
+    "spec": {
+      "part_id": "WM-5104-SC",
+      "component_name": "Side Cutter Blade Kit (Left/Right)",
+      "material": "Heat-Treated Boron Steel",
+      "dimensions": null,
+      "compatible_models": [
+        "CAT 320",
+        "CAT 326 Excavators"
+      ],
+      "service_interval_hours": null
+    },
+    "confidence": 0.92,
+    "needs_review": true,
+    "validation_warnings": [
+      "Missing service interval hours"
+    ],
+    "section": "01_wear_parts",
+    "source_file": "sample_data/01_wear_parts/wm_5104_side_cutter_incomplete.txt"
+  },
+  {
+    "spec": {
+      "part_id": "HYD-2210-CP",
+      "component_name": "High-Pressure Main Hydraulic Pump",
+      "material": "Ductile Cast Iron Housing with Hardened Steel Pistons",
+      "dimensions": "410mm x 285mm x 260mm",
+      "compatible_models": [
+        "CAT 330",
+        "CAT 336",
+        "CAT 345 Excavators"
+      ],
+      "service_interval_hours": 500
+    },
+    "confidence": 0.92,
+    "needs_review": false,
+    "validation_warnings": [],
+    "section": "02_hydraulics",
+    "source_file": "sample_data/02_hydraulics/hyd_2210_main_pump.txt"
+  },
+  {
+    "spec": {
+      "part_id": "HYD-3098-HS",
+      "component_name": "Armored Hydraulic Boom Hose Assembly",
+      "material": null,
+      "dimensions": "1850mm length x 32mm ID",
+      "compatible_models": [
+        "CAT 320D",
+        "CAT 323"
+      ],
+      "service_interval_hours": 500
+    },
+    "confidence": 0.92,
+    "needs_review": true,
+    "validation_warnings": [
+      "Missing material specification"
+    ],
+    "section": "02_hydraulics",
+    "source_file": "sample_data/02_hydraulics/hyd_3098_boom_hose_incomplete.txt"
+  },
+  {
+    "spec": {
+      "part_id": "ENG-7741-FL",
+      "component_name": "Ultra-High Efficiency Fuel Water Separator Filter",
+      "material": "Synthetic Cellulose Media with Aluminum End Caps",
+      "dimensions": "215mm height x 94mm OD",
+      "compatible_models": [
+        "CAT C7.1",
+        "CAT C9.3",
+        "CAT 320",
+        "CAT 330 Engines"
+      ],
+      "service_interval_hours": 500
+    },
+    "confidence": 0.92,
+    "needs_review": false,
+    "validation_warnings": [],
+    "section": "03_engine_filtration",
+    "source_file": "sample_data/03_engine_filtration/eng_7741_fuel_filter.txt"
+  },
+  {
+    "spec": {
+      "part_id": "ENG-8830-TB",
+      "component_name": "Variable Geometry Turbocharger Cartridge",
+      "material": "Inconel Turbine Wheel with Cast Aluminum Compressor",
+      "dimensions": "290mm x 240mm x 210mm",
+      "compatible_models": [
+        "CAT C9.3",
+        "CAT C13 Engines"
+      ],
+      "service_interval_hours": 1000
+    },
+    "confidence": 0.92,
+    "needs_review": false,
+    "validation_warnings": [],
+    "section": "03_engine_filtration",
+    "source_file": "sample_data/03_engine_filtration/eng_8830_turbo_cartridge.txt"
+  },
+  {
+    "spec": {
+      "part_id": "UC-6120-TR",
+      "component_name": "Heavy-Duty Sealed & Lubricated Track Roller",
+      "material": "Through-Hardened Forged Steel Shell",
+      "dimensions": "195mm diameter x 240mm length",
+      "compatible_models": [
+        "CAT D6T",
+        "CAT D6XE Dozers",
+        "CAT 320 Excavators"
+      ],
+      "service_interval_hours": 1000
+    },
+    "confidence": 0.92,
+    "needs_review": false,
+    "validation_warnings": [],
+    "section": "04_undercarriage",
+    "source_file": "sample_data/04_undercarriage/uc_6120_track_roller.txt"
+  },
+  {
+    "spec": {
+      "part_id": "EL-9402-SN",
+      "component_name": "Pressure & Temperature Combo Telematics Sensor",
+      "material": "Stainless Steel 316L Body with IP69K Sealed Connector",
+      "dimensions": "78mm x 28mm hex",
+      "compatible_models": [],
+      "service_interval_hours": 2000
+    },
+    "confidence": 0.92,
+    "needs_review": true,
+    "validation_warnings": [
+      "No compatible machine models found"
+    ],
+    "section": "05_sensors_electrical",
+    "source_file": "sample_data/05_sensors_electrical/el_9402_telematics_sensor_incomplete.txt"
+  }
+]

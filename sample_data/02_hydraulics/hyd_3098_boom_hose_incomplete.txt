@@ -1,0 +1,7 @@
+Part ID: HYD-3098-HS
+Category: Hydraulic Systems
+Component Name: Armored Hydraulic Boom Hose Assembly
+Dimensions: 1850mm length x 32mm ID
+Compatible Models: CAT 320D, CAT 323
+Service Interval: Inspect every 500 operating hours for abrasion or weeping.
+Notes: Four-wire spiral steel reinforcement. Material grade missing from legacy spec sheet.

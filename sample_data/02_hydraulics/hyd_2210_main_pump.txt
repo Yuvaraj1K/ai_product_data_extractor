@@ -1,0 +1,8 @@
+Part ID: HYD-2210-CP
+Category: Hydraulic Systems
+Component Name: High-Pressure Main Hydraulic Pump
+Material: Ductile Cast Iron Housing with Hardened Steel Pistons
+Dimensions: 410mm x 285mm x 260mm
+Compatible Models: CAT 330, CAT 336, CAT 345 Excavators
+Service Interval: Inspect pressure seals every 500 operating hours; rebuild at 6,000 hours.
+Notes: Rated operating pressure 350 bar. Always flush return line filter before commissioning.

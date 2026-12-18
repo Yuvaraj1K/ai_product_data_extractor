@@ -1,0 +1,7 @@
+Part ID: EL-9402-SN
+Category: Sensors & Electrical
+Component Name: Pressure & Temperature Combo Telematics Sensor
+Material: Stainless Steel 316L Body with IP69K Sealed Connector
+Dimensions: 78mm x 28mm hex
+Service Interval: Verify calibration diagnostics every 2,000 operating hours.
+Notes: Outputs CAN J1939 telemetry signal. Compatible machine list omitted in supplier draft.

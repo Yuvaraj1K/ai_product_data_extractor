@@ -1,0 +1,6 @@
+Part ID: WM-5104-SC
+Category: Ground Engaging Wear Parts
+Component Name: Side Cutter Blade Kit (Left/Right)
+Material: Heat-Treated Boron Steel
+Compatible Models: CAT 320, CAT 326 Excavators
+Notes: Bolted edge protection for bucket sidewalls. Torque bolts to 480 Nm. Dimensions and replacement interval pending field verification.
